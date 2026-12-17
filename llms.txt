@@ -1,0 +1,9 @@
+# UnlimitedBD Audio Video Sync Auditor
+
+> Estimate audio-versus-video offset from paired flash and tone events in controlled sync-test media with explicit confidence limitations.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Only for controlled flash/beep calibration clips or verified paired event annotations. Video events have 40 ms sample granularity; input streams should start at a common zero time. Not arbitrary dialogue lip-sync detection.

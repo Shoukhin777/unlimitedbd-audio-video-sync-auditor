@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-audio-video-sync-auditor",
+  "title": "UnlimitedBD Audio Video Sync Auditor",
+  "summary": "Estimate audio-versus-video offset from paired flash and tone events in controlled sync-test media with explicit confidence limitations.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library; separately installed FFmpeg and FFprobe for media mode",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic JSON example schema or trusted local media",
+    "outputs": "Deterministic JSON review evidence (timing benchmark measurements vary); no external side effects.",
+    "limitations": "Only for controlled flash/beep calibration clips or verified paired event annotations. Video events have 40 ms sample granularity; input streams should start at a common zero time. Not arbitrary dialogue lip-sync detection. Media mode uses only trusted local files up to 512 MiB, installed FFmpeg/FFprobe, and bounded sample windows (generally first 30 seconds; native frames capped at 1800). No video upload or modification. External FFmpeg distribution licenses apply."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "media_io.py",
+    "fixtures.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "av-sync",
+    "audio-video",
+    "calibration",
+    "ffmpeg",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#AvSync",
+    "#AudioVideo",
+    "#Calibration",
+    "#Ffmpeg",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Estimate audio-versus-video offset from paired flash and tone events in controlled sync-test media with explicit confidence limitations. Only for controlled flash/beep calibration clips or verified paired event annotations. Video events have 40 ms sample granularity; input streams should start at a common zero time. Not arbitrary dialogue lip-sync detection.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

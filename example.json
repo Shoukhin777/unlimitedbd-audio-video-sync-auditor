@@ -1,0 +1,14 @@
+{
+  "visual_events_ms": [
+    500,
+    1500,
+    2500
+  ],
+  "audio_events_ms": [
+    580,
+    1580,
+    2580
+  ],
+  "max_offset_ms": 40,
+  "max_pair_ms": 250
+}
